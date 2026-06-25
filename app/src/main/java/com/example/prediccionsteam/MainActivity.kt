@@ -99,7 +99,6 @@ class MainActivity : AppCompatActivity() {
                 }
 
                 override fun onFailure(call: Call<PredictionResponse>, t: Throwable) {
-                    // Si hay un error de conexión, lo mostramos aquí
                     tvResultado.text = "Error de red: ${t.message}"
                 }
             })
